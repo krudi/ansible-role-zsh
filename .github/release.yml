@@ -6,6 +6,9 @@ changelog:
         - title: 'Breaking changes'
           labels:
               - 'breaking change'
+        - title: 'Security'
+          labels:
+              - 'security'
         - title: 'Features'
           labels:
               - 'feature'
@@ -13,6 +16,10 @@ changelog:
         - title: 'Fixes'
           labels:
               - 'bug'
+        - title: 'Performance and refactoring'
+          labels:
+              - 'performance'
+              - 'refactor'
         - title: 'Dependencies'
           labels:
               - 'dependencies'
